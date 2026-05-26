@@ -1,0 +1,198 @@
+/* colores de mi paleta */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(180deg, #0d1b2a, #02b4e2);
+    min-height: 100vh;
+    color: #eaeaea;
+    margin: 0;
+    padding: 20px;
+}
+
+#logo {
+    display: block;
+    margin: 40px auto 20px;
+    width: 280px;
+}
+
+#lista {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.carta {
+    border: 3px solid;
+    border-radius: 14px;
+    padding: 16px;
+    width: 230px;
+    height: 280px;
+    text-align: center;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.carta:hover {
+    transform: scale(1.06);
+}
+
+.carta img {
+    width: 180px;
+    height: 180px;
+}
+
+.carta .nombre {
+    font-size: 15px;
+    font-weight: bold;
+    text-transform: capitalize;
+    margin-top: 8px;
+    color: #eaeaea;
+}
+
+.carta .tipo {
+    font-size: 12px;
+    color: #7ecfcf;
+    margin-top: 4px;
+}
+
+/* colores de borde segun tipo */
+.tipo-water    { border-color: #4fc3f7; background-color: #0d1e2d; }
+.tipo-electric { border-color: #ffd54f; background-color: #2a2000; }
+.tipo-psychic  { border-color: #ff80ab; background-color: #2d0a1a; }
+.tipo-dark     { border-color: #8d6e63; background-color: #1a1210; }
+.tipo-normal   { border-color: #eeeeee; background-color: #222222; }
+
+/* pagina de detalle */
+#btn-regresar {
+    background-color: #1b2a3b;
+    color: #7ecfcf;
+    border: 2px solid #7ecfcf;
+    padding: 8px 16px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+#btn-regresar:hover {
+    background-color: #7ecfcf;
+    color: #0d1b2a;
+    transition: background-color 0.3s ease;
+}
+
+#datos {
+    max-width: 600px;
+    margin: 0 auto;
+    border-radius: 16px;
+    padding: 24px;
+    border: 3px solid ;
+}
+
+/* fondo y borde del cuadro de detalle segun el tipo del pokemon */
+#datos.tipo-water    { border-color: #4fc3f7; background-color: #0d1e2d; }
+#datos.tipo-electric { border-color: #ffd54f; background-color: #2a2000; }
+#datos.tipo-psychic  { border-color: #ff80ab; background-color: #2d0a1a; }
+#datos.tipo-dark     { border-color: #8d6e63; background-color: #1a1210; }
+#datos.tipo-normal   { border-color: #eeeeee; background-color: #222222; }
+
+
+#datos h2 {
+    text-transform: capitalize;
+    font-size: 24px;
+}
+
+/* h2 y h3 cambian de color segun el tipo */
+#datos.tipo-water    h2, #datos.tipo-water    h3 { color: #4fc3f7; }
+#datos.tipo-electric h2, #datos.tipo-electric h3 { color: #ffd54f; }
+#datos.tipo-psychic  h2, #datos.tipo-psychic  h3 { color: #ff80ab; }
+#datos.tipo-dark     h2, #datos.tipo-dark     h3 { color: #8d6e63; }
+#datos.tipo-normal   h2, #datos.tipo-normal   h3 { color: #eeeeee; }
+
+#datos img {
+    width: 110px;
+}
+
+/* galeria de sprites */
+#galeria {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin: 12px 0;
+}
+
+#galeria img {
+    width: 230px;
+    background-color: rgba(255,255,255,0.05);
+    border: 2px solid #7ecfcf;
+    border-radius: 10px;
+    padding: 6px;
+}
+
+/* borde de las imagenes de la galeria y evoluciones segun tipo */
+#datos.tipo-water    #galeria img, #datos.tipo-water    .evo-carta { border-color: #4fc3f7; }
+#datos.tipo-electric #galeria img, #datos.tipo-electric .evo-carta { border-color: #ffd54f; }
+#datos.tipo-psychic  #galeria img, #datos.tipo-psychic  .evo-carta { border-color: #ff80ab; }
+#datos.tipo-dark     #galeria img, #datos.tipo-dark     .evo-carta { border-color: #8d6e63; }
+#datos.tipo-normal   #galeria img, #datos.tipo-normal   .evo-carta { border-color: #eeeeee; }
+
+
+/* barras de estadisticas */
+.stat-fila {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 8px;
+}
+
+.stat-nombre {
+    width: 120px;
+    font-size: 12px;
+    color: #aaaacc;
+    text-align: right;
+    text-transform: capitalize;
+}
+
+.stat-num {
+    width: 30px;
+    font-size: 12px;
+    color: #eaeaea;
+}
+
+/* evoluciones */
+#evoluciones {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-top: 10px;
+}
+
+.evo-carta {
+    text-align: center;
+    cursor: pointer;
+    border: 2px solid;
+    border-radius: 10px;
+    padding: 8px;
+    transition: transform 0.2s;
+}
+
+.evo-carta:hover {
+    transform: scale(1.1);
+}
+
+.evo-carta img {
+    width: 64px;
+    display: block;
+    margin: 0 auto;
+}
+
+.evo-carta span {
+    font-size: 11px;
+    text-transform: capitalize;
+}
+
+.flecha {
+    font-size: 20px;
+    color: #7ecfcf;
+}
+
